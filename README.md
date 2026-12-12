@@ -413,8 +413,6 @@ Mechanical and 3D CAD design of an autonomous delivery robot in Autodesk Invento
       <a href="robot-delivery-3d-top-bays-overhead.png"><img src="robot-delivery-3d-top-bays-overhead.png" width="160" alt="Overhead Bays"/></a><br/>
       <sub><b>Overhead Bays</b><br/>Top-down view</sub>
     </td>
-    <td align="center" width="25%">
-      <a href="inventor-parts-robot-assembly-bom.png"><img src="inventor-parts-robot-assembly-bom.png" width="160" alt="Assembly BOM"/></a><br/>
       <sub><b>Assembly BOM</b><br/>Parts table</sub>
     </td>
   </tr>
