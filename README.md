@@ -127,7 +127,7 @@ Residential house design drafted following Finnish building standards (`ARK`), c
   </tr>
   <tr>
     <td align="center" width="50%">
-      <a href="arch-house-floor-plan-fire-ratings.png"><img src="arch-house-floor-plan-fire-ratings.png" width="360" alt="Floor Plan with Fire Ratings"/></a><br/>
+      <a href="arch-house-floor-plan-fire-ratings-v2.png"><img src="arch-house-floor-plan-fire-ratings-v2.png" width="360" alt="Floor Plan with Fire Ratings"/></a><br/>
       <sub><b>Floor Plan — Fire Ratings & Dimensions</b><br/>EI 90 / REI 240 assemblies & room areas</sub>
     </td>
     <td align="center" width="50%">
@@ -157,4 +157,55 @@ Residential house design drafted following Finnish building standards (`ARK`), c
   </tr>
 </table>
 
-More architectural sheets, sections & 3D renders: [Floor Plan Fire Ratings v2](arch-house-floor-plan-fire-ratings-v2.png) · [Section A–F & Room Schedule](arch-house-section-af-room-schedule.png) · [Facade Elevation & Balcony](arch-house-facade-elevation-balcony.png) · [2D Sections Pair](arch-house-2d-sections-ark-pair.png) · [Longitudinal Section](arch-house-longitudinal-section-ark.png) · [Cross Section A–F Stairs](arch-house-cross-section-af-stairs.png) · [Interior Windows Render](arch-house-interior-windows-render.png) · [3D Site & Facade](arch-house-3d-site-and-facade.png) · [3D Day Exterior](arch-house-3d-day-exterior-view.png) · [3D Terrace & Car View](arch-house-3d-terrace-car-view.png) · [3D Tiled Interior](arch-house-3d-tiled-interior-detail.png) · [3D Balcony Detail](arch-house-3d-balcony-structure-detail.png) · [3D Section A–H](arch-house-3d-section-ah-interior.png) · [3D Cross Section v2](arch-house-3d-cross-section-v2.png) · [3D Interior v2](arch-house-3d-interior-kitchen-stair-v
+More architectural sheets, sections & 3D renders: [Section A–F & Room Schedule](arch-house-section-af-room-schedule.png) · [Facade Elevation & Balcony](arch-house-facade-elevation-balcony.png) · [2D Sections Pair](arch-house-2d-sections-ark-pair.png) · [Longitudinal Section](arch-house-longitudinal-section-ark.png) · [Cross Section A–F Stairs](arch-house-cross-section-af-stairs.png) · [Interior Windows Render](arch-house-interior-windows-render.png) · [3D Site & Facade](arch-house-3d-site-and-facade.png) · [3D Day Exterior](arch-house-3d-day-exterior-view.png) · [3D Terrace & Car View](arch-house-3d-terrace-car-view.png) · [3D Tiled Interior](arch-house-3d-tiled-interior-detail.png) · [3D Balcony Detail](arch-house-3d-balcony-structure-detail.png) · [3D Section A–H](arch-house-3d-section-ah-interior.png) · [3D Cross Section v2](arch-house-3d-cross-section-v2.png) · [3D Interior v2](arch-house-3d-interior-kitchen-stair-v2.png)
+
+---
+
+## 4. Site Plans (1:200) & MEP / HVAC Systems Documentation
+
+Site plans (`Asemapiirustus`, scale **1:200**) covering electrical & telecom layouts, landscaping (`Pihasuunnitelma`), heating (`Lämmitys`), and water & drainage (`Vesi ja viemäröinti`), paired with HVAC automation schematics, I/O lists, and ventilation/duct schedules.
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="site-plan-1200-electrical-telecom.png"><img src="site-plan-1200-electrical-telecom.png" width="360" alt="Site Plan Electrical and Telecom"/></a><br/>
+      <sub><b>Site Plan (1:200) — Electrical & Telecom</b><br/>Sähkö- ja tietojärjestelmät (Sheet 1002)</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="site-plan-1200-water-drainage.png"><img src="site-plan-1200-water-drainage.png" width="360" alt="Site Plan Water and Drainage"/></a><br/>
+      <sub><b>Site Plan (1:200) — Water & Drainage</b><br/>Vesi ja viemäröinti (Sheet 1201)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="site-plan-1200-landscaping-layout.png"><img src="site-plan-1200-landscaping-layout.png" width="360" alt="Site Plan Landscaping"/></a><br/>
+      <sub><b>Site Plan (1:200) — Landscaping</b><br/>Pihasuunnitelma & site layout (Sheet 1003)</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="site-plan-1200-heating-layout.png"><img src="site-plan-1200-heating-layout.png" width="360" alt="Site Plan Heating"/></a><br/>
+      <sub><b>Site Plan (1:200) — Heating Layout</b><br/>Lämmitys & route plan (Sheet 1101)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="hvac-automation-schematics.png"><img src="hvac-automation-schematics.png" width="360" alt="HVAC Automation Schematics"/></a><br/>
+      <sub><b>HVAC Automation Schematics</b><br/>Control & building systems schematic</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="mep-ventilation-layout-table.png"><img src="mep-ventilation-layout-table.png" width="360" alt="MEP Ventilation Layout Table"/></a><br/>
+      <sub><b>MEP Ventilation Layout Schedule</b><br/>Ventilation system parameters & layout data</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="hvac-automation-io-list.png"><img src="hvac-automation-io-list.png" width="360" alt="HVAC Automation I/O List"/></a><br/>
+      <sub><b>HVAC I/O List</b><br/>Input/output signal points specification</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="mep-duct-layout-schedule.png"><img src="mep-duct-layout-schedule.png" width="360" alt="MEP Duct Layout Schedule"/></a><br/>
+      <sub><b>MEP Duct Layout Schedule</b><br/>Ductwork sizing & routing schedule</sub>
+    </td>
+  </tr>
+</table>
+
+More HVAC/MEP sheets: [HVAC I/O List (1)](hvac-automation-io-list1.png) · [HVAC I/O List (2)](hvac-automation-io-list2.png)
